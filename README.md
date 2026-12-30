@@ -31,10 +31,8 @@ pip install smf-solver
 
 ## More tools for robots and drones
 
-| | |
-|---|---|
-| [spectra-flight](https://github.com/danlil240/spectra-flight) | Opens a PX4 flight log and shows what went wrong, with the plots to prove it |
-| [ros2bag2csv](https://github.com/danlil240/ros2bag2csv) | Repairs ROS 2 bags and exports them to CSV or JSON Lines, no ROS needed |
-| [ros2-supercharged](https://github.com/danlil240/ros2-supercharged) | Makes ROS 2 faster to use in the terminal, with search and live previews for zsh |
+- **[spectra-flight](https://github.com/danlil240/spectra-flight):** Opens a PX4 flight log and shows what went wrong, with the plots to prove it
+- **[ros2bag2csv](https://github.com/danlil240/ros2bag2csv):** Repairs ROS 2 bags and exports them to CSV or JSON Lines, no ROS needed
+- **[ros2-supercharged](https://github.com/danlil240/ros2-supercharged):** Makes ROS 2 faster to use in the terminal, with search and live previews for zsh
 
 Building something that moves on its own? Find me on [LinkedIn](https://www.linkedin.com/in/daniel-lilintal).
