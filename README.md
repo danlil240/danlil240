@@ -26,7 +26,7 @@ pip install spectra-plot
 pip install smf-solver
 ```
 
-It also solves `A x = b` on its own, from Python, C++ and C, for any sparse symmetric matrix.
+It also solves `A x = b` on its own, from Python, C++ and C, when `A` is sparse, real and symmetric.
 
 ## More tools for robots and drones
 
