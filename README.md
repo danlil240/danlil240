@@ -7,7 +7,7 @@
 [Spectra](https://github.com/danlil240/Spectra) draws 2D, 3D and live plots on the GPU, from C++, Python or Rust. Here a Fourier series draws a drone, and the drone takes off:
 
 <a href="https://github.com/danlil240/Spectra">
-  <img src="https://raw.githubusercontent.com/danlil240/Spectra/main/docs/images/hero/fourier-drone.webp" alt="Turning circles of a Fourier series draw a quadcopter. It takes off over a surface that ripples below it, and flies past the camera. Drawn by Spectra" width="100%">
+  <img src="https://raw.githubusercontent.com/danlil240/Spectra/main/docs/images/hero/fourier-drone.webp" alt="The Spectra window: turning circles of a Fourier series draw a quadcopter in a 2D plot. The plot turns to 3D, and the drone takes off and flies over a rippling surface" width="100%">
 </a>
 
 ```bash
