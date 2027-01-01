@@ -16,18 +16,17 @@ pip install spectra-plot
 
 ## smf: make IPOPT faster
 
-[smf](https://github.com/danlil240/smf-solver) is a free sparse linear solver that plugs into the IPOPT you already have in CasADi, cyipopt and JuMP. In [this benchmark](https://github.com/danlil240/smf-solver/blob/main/docs/performance/2026-12-03-ipopt-ampl-nlp.md), IPOPT ran faster with smf than with MA57 on 40 of 41 problems:
+[smf](https://github.com/danlil240/smf-solver) is a free sparse linear solver that plugs into the IPOPT you already have in CasADi, cyipopt and JuMP. With MUMPS, the solver most IPOPT packages ship, IPOPT takes [2.6 times as long on average](https://github.com/danlil240/smf-solver/blob/main/docs/performance/2027-01-01-ipopt-all-solvers.md) over 42 benchmark problems, with one thread each.
 
 <a href="https://github.com/danlil240/smf-solver">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danlil240/smf-solver/main/docs/images/ipopt-speedup-dark.svg">
-    <img src="https://raw.githubusercontent.com/danlil240/smf-solver/main/docs/images/ipopt-speedup-light.svg" alt="How many times faster IPOPT is with smf than with MA57, for each of 41 benchmark problems" width="100%">
-  </picture>
+  <img src="https://raw.githubusercontent.com/danlil240/smf-solver/main/docs/images/smf-poster.jpg" alt="Poster: a green contour map with the letters smf as a blue lake in the valley. An orange route, a real IPOPT run, leads from Initial Guess in the mountains down into the lake. The slogan reads: All paths lead down to smf." width="100%">
 </a>
 
 ```bash
 pip install smf-solver
 ```
+
+It also solves `A x = b` on its own, from Python, C++ and C, for any sparse symmetric matrix.
 
 ## More tools for robots and drones
 
