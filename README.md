@@ -4,10 +4,10 @@
 
 ## Spectra: plots that keep up with your data
 
-[Spectra](https://github.com/danlil240/Spectra) draws 2D, 3D and live plots on the GPU, from C++, Python or Rust. This is a signal with 10 million points:
+[Spectra](https://github.com/danlil240/Spectra) draws 2D, 3D and live plots on the GPU, from C++, Python or Rust. Here a Fourier series draws a drone, and the drone takes off:
 
 <a href="https://github.com/danlil240/Spectra">
-  <img src="https://raw.githubusercontent.com/danlil240/Spectra/main/docs/images/hero/zoom.gif" alt="A signal of 10 million points in Spectra, zoomed in until single samples show, and back out" width="100%">
+  <img src="https://raw.githubusercontent.com/danlil240/Spectra/main/docs/images/hero/fourier-drone.webp" alt="Turning circles of a Fourier series draw a quadcopter. It takes off over a surface that ripples below it, and flies past the camera. Drawn by Spectra" width="100%">
 </a>
 
 ```bash
